@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_app"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="14dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnAtras"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:backgroundTint="@color/fondo_tarjeta"
+            android:text="← Atrás"
+            android:textColor="@color/texto_principal"
+            android:textSize="13sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:text="👤 Clientes"
+            android:textColor="@color/texto_principal"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="14dp"
+        android:background="@drawable/fondo_tarjeta"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <EditText
+            android:id="@+id/etNombresCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/fondo_campo"
+            android:hint="Nombres"
+            android:inputType="textPersonName"
+            android:textColor="@color/texto_principal"
+            android:textColorHint="@color/texto_secundario" />
+
+        <EditText
+            android:id="@+id/etApellidosCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/fondo_campo"
+            android:hint="Apellidos"
+            android:inputType="textPersonName"
+            android:textColor="@color/texto_principal"
+            android:textColorHint="@color/texto_secundario" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/etCiCliente"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/fondo_campo"
+                android:digits="0123456789"
+                android:hint="CI (máx. 8)"
+                android:inputType="number"
+                android:maxLength="8"
+                android:textColor="@color/texto_principal"
+                android:textColorHint="@color/texto_secundario" />
+
+            <EditText
+                android:id="@+id/etCelularCliente"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/fondo_campo"
+                android:digits="0123456789"
+                android:hint="Celular (8)"
+                android:inputType="number"
+                android:maxLength="8"
+                android:textColor="@color/texto_principal"
+                android:textColorHint="@color/texto_secundario" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvMensajeCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btnGuardarCliente"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:backgroundTint="@color/verde_deportivo"
+            android:text="Guardar Cliente"
+            android:textColor="@color/texto_principal"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/llBotonesEdicion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:visibility="gone">
+
+            <Button
+                android:id="@+id/btnActualizarCliente"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/ambar_deportivo"
+                android:text="Guardar"
+                android:textColor="@color/fondo_app"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnCancelarEdicion"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/rojo_alerta"
+                android:text="Cancelar"
+                android:textColor="@color/texto_principal"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="Clientes Registrados (Toca para editar o activar/desactivar)"
+        android:textColor="@color/ambar_deportivo"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <ListView
+        android:id="@+id/lvClientes"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@drawable/fondo_tarjeta"
+        android:divider="@color/fondo_app"
+        android:dividerHeight="4dp"
+        android:padding="6dp" />
+
+</LinearLayout>

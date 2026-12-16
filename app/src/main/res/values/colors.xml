@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fondo_app">#0F172A</color>
+    <color name="fondo_tarjeta">#1E293B</color>
+    <color name="fondo_campo">#334155</color>
+    <color name="verde_deportivo">#16A34A</color>
+    <color name="verde_oscuro">#15803D</color>
+    <color name="ambar_deportivo">#F59E0B</color>
+    <color name="rojo_alerta">#DC2626</color>
+    <color name="texto_principal">#F8FAFC</color>
+    <color name="texto_secundario">#94A3B8</color>
+</resources>
